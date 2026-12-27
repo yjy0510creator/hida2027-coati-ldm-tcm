@@ -1,0 +1,28 @@
+{
+  "seed1": {
+    "L4": {
+      "lib": "L4",
+      "prop": "qed",
+      "classifier_seed": 1,
+      "n": 192,
+      "achieved": 0.7282732332038547,
+      "baseline": 0.6055803401888189,
+      "gain": 0.12269289301503583,
+      "classifier_acc_train": 1.0,
+      "seconds": 401.3674383163452
+    }
+  },
+  "seed2": {
+    "L4": {
+      "lib": "L4",
+      "prop": "qed",
+      "classifier_seed": 2,
+      "n": 189,
+      "achieved": 0.734192177465321,
+      "baseline": 0.6055803401888189,
+      "gain": 0.12861183727650205,
+      "classifier_acc_train": 1.0,
+      "seconds": 573.4685742855072
+    }
+  }
+}

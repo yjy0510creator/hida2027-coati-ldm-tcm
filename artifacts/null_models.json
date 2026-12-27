@@ -1,0 +1,143 @@
+{
+  "L1": {
+    "r2": 0.9523038608803507,
+    "perm_cos_mean": 0.034202441573143005,
+    "perm_cos_sd": 0.020727794617414474,
+    "generated": {
+      "untuned": {
+        "n": 275,
+        "inflation_real": 1.5674248933792114,
+        "null_random_mean": 1.5673270553106007,
+        "null_random_sd": 0.0005750758162320245,
+        "p_random": 0.425,
+        "null_perm_mean": 1.5668615651130677,
+        "null_perm_sd": 0.00018324962607753882,
+        "p_perm": 0.0
+      },
+      "uncond": {
+        "n": 275,
+        "inflation_real": 1.0703142881393433,
+        "null_random_mean": 1.070257493259729,
+        "null_random_sd": 0.00019608149679347777,
+        "p_random": 0.34,
+        "null_perm_mean": 1.0701339864730834,
+        "null_perm_sd": 6.435791138638576e-05,
+        "p_perm": 0.0
+      },
+      "CFG": {
+        "n": 291,
+        "inflation_real": 1.242490530014038,
+        "null_random_mean": 1.2423325092289956,
+        "null_random_sd": 0.0009131412902287423,
+        "p_random": 0.51,
+        "null_perm_mean": 1.242065680027008,
+        "null_perm_sd": 0.00016122693799889418,
+        "p_perm": 0.0
+      },
+      "CG": {
+        "n": 196,
+        "inflation_real": 1.0880838632583618,
+        "null_random_mean": 1.0880329649446727,
+        "null_random_sd": 0.00023516998701966706,
+        "p_random": 0.375,
+        "null_perm_mean": 1.087897653579712,
+        "null_perm_sd": 7.323645948696184e-05,
+        "p_perm": 0.0
+      }
+    }
+  },
+  "L2": {
+    "r2": 0.9613848748727116,
+    "perm_cos_mean": 0.024236559867858887,
+    "perm_cos_sd": 0.020294710993766785,
+    "generated": {
+      "untuned": {
+        "n": 282,
+        "inflation_real": 1.659965991973877,
+        "null_random_mean": 1.6597635645089865,
+        "null_random_sd": 0.000767455516681532,
+        "p_random": 0.36,
+        "null_perm_mean": 1.6593938994407653,
+        "null_perm_sd": 0.00012162993718871458,
+        "p_perm": 0.0
+      },
+      "uncond": {
+        "n": 273,
+        "inflation_real": 1.1123040914535522,
+        "null_random_mean": 1.1122106933933014,
+        "null_random_sd": 0.0003332445334175078,
+        "p_random": 0.335,
+        "null_perm_mean": 1.112074682712555,
+        "null_perm_sd": 5.567394473012679e-05,
+        "p_perm": 0.0
+      },
+      "CFG": {
+        "n": 283,
+        "inflation_real": 1.2069895267486572,
+        "null_random_mean": 1.2066812567668124,
+        "null_random_sd": 0.0011549101501818803,
+        "p_random": 0.49,
+        "null_perm_mean": 1.206564075946808,
+        "null_perm_sd": 0.00010206424083552678,
+        "p_perm": 0.0
+      },
+      "CG": {
+        "n": 180,
+        "inflation_real": 1.15837824344635,
+        "null_random_mean": 1.1582732619911476,
+        "null_random_sd": 0.0003562974656780802,
+        "p_random": 0.395,
+        "null_perm_mean": 1.1581456542015076,
+        "null_perm_sd": 5.165528895437234e-05,
+        "p_perm": 0.0
+      }
+    }
+  },
+  "L3": {
+    "r2": 0.9646603077952958,
+    "perm_cos_mean": 0.03829933702945709,
+    "perm_cos_sd": 0.023621072992682457,
+    "generated": {
+      "untuned": {
+        "n": 282,
+        "inflation_real": 1.750083088874817,
+        "null_random_mean": 1.7493480820727734,
+        "null_random_sd": 0.0006867664389244041,
+        "p_random": 0.1,
+        "null_perm_mean": 1.7488245368003845,
+        "null_perm_sd": 0.0002642868661536048,
+        "p_perm": 0.0
+      },
+      "uncond": {
+        "n": 247,
+        "inflation_real": 1.1422477960586548,
+        "null_random_mean": 1.141980855926754,
+        "null_random_sd": 0.00029779945109184575,
+        "p_random": 0.155,
+        "null_perm_mean": 1.1417507314682007,
+        "null_perm_sd": 0.00011614787724419509,
+        "p_perm": 0.0
+      },
+      "CFG": {
+        "n": 266,
+        "inflation_real": 1.113311767578125,
+        "null_random_mean": 1.11249685655386,
+        "null_random_sd": 0.0008006925617829425,
+        "p_random": 0.105,
+        "null_perm_mean": 1.112147445678711,
+        "null_perm_sd": 0.000279188346455523,
+        "p_perm": 0.0
+      },
+      "CG": {
+        "n": 185,
+        "inflation_real": 1.2064424753189087,
+        "null_random_mean": 1.2063912557577643,
+        "null_random_sd": 0.0003598048826980681,
+        "p_random": 0.475,
+        "null_perm_mean": 1.2061513924598695,
+        "null_perm_sd": 0.0001047266500868063,
+        "p_perm": 0.0
+      }
+    }
+  }
+}

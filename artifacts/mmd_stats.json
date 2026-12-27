@@ -1,0 +1,23 @@
+{
+  "PRE": {
+    "mmd": 0.11069,
+    "bandwidth_sq": 697.359,
+    "null_mean": 4e-05,
+    "null_p95": 0.00238,
+    "p_value": 0.0
+  },
+  "U2": {
+    "mmd": 0.00403,
+    "bandwidth_sq": 565.081,
+    "null_mean": 0.00014,
+    "null_p95": 0.00237,
+    "p_value": 0.015
+  },
+  "C2": {
+    "mmd": 0.23927,
+    "bandwidth_sq": 495.269,
+    "null_mean": 5e-05,
+    "null_p95": 0.00188,
+    "p_value": 0.0
+  }
+}

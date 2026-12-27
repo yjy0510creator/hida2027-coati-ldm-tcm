@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated HIDA 2027 manuscript."
+title: "Adapting a latent diffusion model to a small traditional Chinese medicine compound library: a two-level data-analysis study of fingerprint fidelity and scaffold diversity"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "MIT"
+authors:
+  - family-names: "Yang"
+    given-names: "Jiayi"
+    orcid: "https://orcid.org/0009-0008-3964-0255"
+    affiliation: "School of Medical Information Engineering, Gansu University of Chinese Medicine, Lanzhou 730101, China"
+  - family-names: "Han"
+    given-names: "Weiwei"
+    affiliation: "School of Medical Information Engineering, Gansu University of Chinese Medicine, Lanzhou 730101, China"
+    email: "hww@gsszy.edu.cn"
+preferred-citation:
+  type: conference-paper
+  title: "Adapting a latent diffusion model to a small traditional Chinese medicine compound library: a two-level data-analysis study of fingerprint fidelity and scaffold diversity"
+  authors:
+    - family-names: "Yang"
+      given-names: "Jiayi"
+      orcid: "https://orcid.org/0009-0008-3964-0255"
+    - family-names: "Han"
+      given-names: "Weiwei"
+  year: 2027
+  conference:
+    name: "HIDA 2027: 3rd International Conference on Health Informatization and Data Analysis"
+  notes: "Submission ID RZ63QVDWID; manuscript under review at the time of release."

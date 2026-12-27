@@ -1,0 +1,70 @@
+{
+  "n_rows": 2827,
+  "n_unique_canonical_smiles": 2827,
+  "n_rdkit_parseable": 2827,
+  "n_multi_fragment": 0,
+  "source_db": {
+    "LOTUS": 963,
+    "TCMSP+HERB": 471,
+    "TCMSP": 421,
+    "HERB": 387,
+    "TCMSP+LOTUS+HERB": 318,
+    "LOTUS+HERB": 152,
+    "TCMSP+LOTUS": 115
+  },
+  "n_three_source": 318,
+  "n_two_source": 738,
+  "n_single_source": 1771,
+  "n_murcko_scaffolds": 733,
+  "n_singleton_scaffolds": 433,
+  "n_acyclic_compounds": 441,
+  "scaffold_to_molecule": 0.2593,
+  "n_cyclic": 2386,
+  "ring_composition": {
+    "mono": 17.48,
+    "bi": 17.85,
+    "tri_plus": 64.67
+  },
+  "median_MW": 342.34,
+  "median_TPSA": 69.67,
+  "median_QED": 0.451,
+  "median_LogP": 2.71,
+  "MW_quartiles": [
+    204.23,
+    342.34,
+    458.57
+  ],
+  "TPSA_quartiles": [
+    26.3,
+    69.67,
+    136.3
+  ],
+  "QED_quartiles": [
+    0.275,
+    0.451,
+    0.575
+  ],
+  "lipinski_pass_pct": 57.1,
+  "veber_pass_pct": 69.8,
+  "herb_membership": {
+    "党参": 251,
+    "大黄": 194,
+    "当归": 352,
+    "枸杞": 291,
+    "款冬花": 249,
+    "猪苓": 87,
+    "甘草": 903,
+    "秦艽": 153,
+    "肉苁蓉": 269,
+    "锁阳": 89,
+    "麻黄": 468,
+    "黄芪": 317
+  },
+  "median_NN_Tanimoto": 0.793,
+  "pct_at_least_one_neighbour_gt_0.7": 61.3,
+  "n_high_activity_ob30_dl018": 231,
+  "high_activity_median_QED": 0.487,
+  "rest_median_QED": 0.447,
+  "high_activity_median_LogP": 4.09,
+  "rest_median_LogP": 2.55
+}

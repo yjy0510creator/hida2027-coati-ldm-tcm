@@ -1,0 +1,24 @@
+# Requirements for the analysis code
+
+The scripts were developed with Python 3 and a CPU-only environment.
+
+```
+torch
+numpy
+pandas
+scipy
+rdkit
+```
+
+COATI-LDM is an external research package and is not installed by these requirements. For
+training/sampling scripts, install COATI-LDM from its original authors and set:
+
+- `COATI_ROOT` — path to the COATI-LDM package directory (default: `vendor/COATI-LDM`);
+- `COATI_WEIGHTS` — path to `general_doc.pt`;
+- `COATI_DIFFUSER` — path to `general_coati_diffuser.pt` (for scripts that use it);
+- `NTHREADS` — number of CPU threads (the manuscript used 7–8).
+
+The analysis-only scripts (`1621`, `1622`, `1623`, `1629`, `1644`, `1652`, `1653`) use RDKit,
+NumPy, Pandas and SciPy and do not need COATI-LDM. Exact package versions used in the working
+study were not recorded; the code is written for the APIs present at the time of the HIDA 2027
+revision.

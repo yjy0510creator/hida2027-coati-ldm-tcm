@@ -1,0 +1,22 @@
+{
+  "QED": {
+    "slope": 0.528,
+    "slope_ci": [
+      0.382,
+      0.673
+    ],
+    "target_span": 0.572,
+    "generated_span": 0.422,
+    "span_pct": 74
+  },
+  "LogP": {
+    "slope": 10.214,
+    "slope_ci": [
+      10.05,
+      10.378
+    ],
+    "target_span": 7.877,
+    "generated_span": 8.171,
+    "span_pct": 104
+  }
+}
