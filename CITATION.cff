@@ -11,6 +11,7 @@ authors:
     affiliation: "School of Medical Information Engineering, Gansu University of Chinese Medicine, Lanzhou 730101, China"
   - family-names: "Han"
     given-names: "Weiwei"
+    orcid: "https://orcid.org/0009-0001-6845-6691"
     affiliation: "School of Medical Information Engineering, Gansu University of Chinese Medicine, Lanzhou 730101, China"
     email: "hww@gsszy.edu.cn"
 preferred-citation:
@@ -22,6 +23,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0008-3964-0255"
     - family-names: "Han"
       given-names: "Weiwei"
+      orcid: "https://orcid.org/0009-0001-6845-6691"
   year: 2027
   conference:
     name: "HIDA 2027: 3rd International Conference on Health Informatization and Data Analysis"

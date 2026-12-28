@@ -4,7 +4,7 @@ Code, curated data and reproducibility artifacts for the manuscript:
 
 **“Adapting a latent diffusion model to a small traditional Chinese medicine compound library: a two-level data-analysis study of fingerprint fidelity and scaffold diversity”**
 
-Jiayi Yang and Weiwei Han\*  
+Jiayi Yang (ORCID 0009-0008-3964-0255) and Weiwei Han\* (ORCID 0009-0001-6845-6691)  
 School of Medical Information Engineering, Gansu University of Chinese Medicine  
 HIDA 2027 submission (paper ID RZ63QVDWID)
 
