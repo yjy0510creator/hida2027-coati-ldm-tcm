@@ -1,0 +1,41 @@
+{
+  "arms": [
+    {
+      "scale": 1.0,
+      "n_unique": 283,
+      "cyclic": 283,
+      "tri_cyclic_plus": 70,
+      "pct": 24.7
+    },
+    {
+      "scale": 1.5,
+      "n_unique": 292,
+      "cyclic": 292,
+      "tri_cyclic_plus": 52,
+      "pct": 17.8
+    },
+    {
+      "scale": 2.0,
+      "n_unique": 284,
+      "cyclic": 284,
+      "tri_cyclic_plus": 27,
+      "pct": 9.5
+    },
+    {
+      "scale": 3.0,
+      "n_unique": 277,
+      "cyclic": 275,
+      "tri_cyclic_plus": 8,
+      "pct": 2.9
+    },
+    {
+      "scale": 5.0,
+      "n_unique": 283,
+      "cyclic": 283,
+      "tri_cyclic_plus": 1,
+      "pct": 0.4
+    }
+  ],
+  "z": -10.75470705506249,
+  "p": 0.0
+}

@@ -17,6 +17,7 @@ directory layout is documented in the root `README.md`.
 | `1623_basis_check.py` | All-valid versus unique-molecule evaluation bases. |
 | `1624_sample_singleprop.py` | Samples the cLogP-only or TPSA-only model. |
 | `1625_sample_cg_seed.py` | Classifier-guidance sampling at a chosen seed. |
+| `1370_sample_qedonly_cd.py` | QED-only conditioning with condition dropout; used for extra-seed sampling. |
 | `1629_eval_composition.py` | Unique-molecule evaluation of QED/cLogP/TPSA-only and three-property arms. |
 | `1644_extra_seed_eval.py` | CG and QED-only extra-seed stability. |
 | `1652_eval_singleprop_seed102.py` | Second-seed evaluation of cLogP-only and TPSA-only at a = 3.0. |

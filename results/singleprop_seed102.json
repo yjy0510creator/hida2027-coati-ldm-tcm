@@ -1,0 +1,22 @@
+{
+  "clogp_only": {
+    "n": 214,
+    "ind": 89.7,
+    "tri": 42.5,
+    "med": 16.0,
+    "scaffolds": 99,
+    "covered": 16,
+    "coverage": 2.2,
+    "discordant": 48.4
+  },
+  "tpsa_only": {
+    "n": 272,
+    "ind": 69.1,
+    "tri": 57.4,
+    "med": 16.0,
+    "scaffolds": 186,
+    "covered": 19,
+    "coverage": 2.6,
+    "discordant": 72.3
+  }
+}
